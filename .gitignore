@@ -1,0 +1,16 @@
+
+
+venv/
+pycache/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+
+
+
+chroma/
+.db
+temp_file_
+
+
+.streamlit/

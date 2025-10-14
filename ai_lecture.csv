@@ -1,0 +1,5 @@
+Topic,Content
+Artificial Intelligence,"AI is the simulation of human intelligence processes by machines, especially computer systems. Applications include expert systems, natural language processing, speech recognition, and machine vision. AI systems use complex algorithms to learn, reason, and perceive."
+Machine Learning,"Machine Learning is a subset of AI that enables systems to learn from data. It includes supervised (learning from labeled data), unsupervised (finding patterns in unlabeled data), and reinforcement learning (learning through trial and error)."
+Neural Networks,"Neural networks are computing systems inspired by the human brain. They consist of layers of nodes (neurons) connected by weights. Deep learning uses neural networks with multiple layers to model complex, non-linear relationships."
+Natural Language Processing,"NLP deals with the interaction between computers and human language. Core tasks include text summarization, machine translation, sentiment analysis, and named entity recognition. It forms the basis of modern chatbots and search engines."
